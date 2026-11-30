@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20" role="img" aria-label="Türkiye">
+  <path fill="#e30a17" d="M0 0h30v20H0z"/>
+  <circle cx="12" cy="10" r="6" fill="#fff"/>
+  <circle cx="14" cy="10" r="4.8" fill="#e30a17"/>
+  <path fill="#fff" d="m19.2 6.4.8 2.7h2.8l-2.3 1.7.9 2.7-2.2-1.7-2.3 1.7.9-2.7-2.3-1.7h2.8z"/>
+</svg>
