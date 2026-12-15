@@ -73,6 +73,12 @@ collections:
         options:
           - { label: "Draft – not on the website", value: draft }
           - { label: "Published – on the website", value: published }
+      - name: sample
+        label: Sample article
+        widget: boolean
+        default: false
+        required: false
+        hint: "Example text to show how the blog looks. The website marks it as a sample. Delete sample articles once real ones are published."
       - name: category
         label: Category
         widget: select

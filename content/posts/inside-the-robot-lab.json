@@ -1,0 +1,45 @@
+{
+  "en": {
+    "title": "Inside the Robot Lab: a delivery robot in a virtual factory",
+    "date": "2026-12-03",
+    "status": "published",
+    "sample": true,
+    "category": "results",
+    "author": "",
+    "organisation": "AI.ROBOTECH Consortium",
+    "cover": "/content/media/robot-lab-scenario.jpg",
+    "cover_alt": "Simulated delivery robot stopping before a person on a marked walkway",
+    "summary": "A first look at the scenario in which learners watch a robot map its surroundings, plan a route and react to people.",
+    "body": "The Robot Lab is where learners will practise safe robotics in a virtual factory. The first scenario follows a delivery robot as it maps its surroundings, plans a route and slows down or stops when a person crosses its path.\n\nLearners can see what the robot senses and why it decides to wait. Later scenarios will add obstacles, poor visibility and security risks, so learners can compare what happens when a safety setting changes.\n\nA short preview of the scenario is on the Robot Lab page of this website."
+  },
+  "de": {
+    "title": "Ein Blick ins Robot Lab: ein Lieferroboter in einer virtuellen Fabrik",
+    "cover_alt": "Simulierter Lieferroboter hält vor einer Person auf einem markierten Fußweg",
+    "summary": "Ein erster Blick auf das Szenario, in dem Lernende verfolgen, wie ein Roboter seine Umgebung kartiert, eine Route plant und auf Menschen reagiert.",
+    "body": "Im Robot Lab üben Lernende sichere Robotik in einer virtuellen Fabrik. Das erste Szenario begleitet einen Lieferroboter, der seine Umgebung kartiert, eine Route plant und langsamer wird oder anhält, wenn eine Person seinen Weg kreuzt.\n\nLernende sehen, was der Roboter wahrnimmt und warum er wartet. Spätere Szenarien ergänzen Hindernisse, schlechte Sicht und Sicherheitsrisiken, damit Lernende vergleichen können, was passiert, wenn sich eine Sicherheitseinstellung ändert.\n\nEine kurze Vorschau des Szenarios zeigt die Robot-Lab-Seite dieser Website."
+  },
+  "it": {
+    "title": "Dentro il Robot Lab: un robot di consegna in una fabbrica virtuale",
+    "cover_alt": "Robot di consegna simulato che si ferma davanti a una persona su un passaggio segnato",
+    "summary": "Un primo sguardo allo scenario in cui chi impara osserva un robot che mappa l'ambiente, pianifica un percorso e reagisce alle persone.",
+    "body": "Nel Robot Lab chi impara si esercita nella robotica sicura in una fabbrica virtuale. Il primo scenario segue un robot di consegna che mappa l'ambiente, pianifica un percorso e rallenta o si ferma quando una persona gli attraversa la strada.\n\nSi vede che cosa percepisce il robot e perché decide di aspettare. Gli scenari successivi aggiungeranno ostacoli, scarsa visibilità e rischi per la sicurezza informatica, così da confrontare che cosa succede quando cambia un'impostazione di sicurezza.\n\nUn'anteprima dello scenario è nella pagina Robot Lab di questo sito."
+  },
+  "et": {
+    "title": "Pilk robotilaborisse: kullerrobot virtuaalses tehases",
+    "cover_alt": "Simuleeritud kullerrobot peatub märgistatud käigurajal inimese ees",
+    "summary": "Esimene pilk stsenaariumile, kus õppijad jälgivad, kuidas robot oma ümbruse kaardistab, teekonna planeerib ja inimestele reageerib.",
+    "body": "Robotilaboris harjutavad õppijad ohutut robootikat virtuaalses tehases. Esimene stsenaarium jälgib kullerrobotit, mis kaardistab oma ümbruse, planeerib teekonna ning aeglustab või peatub, kui inimene tema teed ületab.\n\nÕppijad näevad, mida robot tajub ja miks ta otsustab oodata. Hilisemad stsenaariumid lisavad takistusi, halba nähtavust ja turvariske, et õppijad saaksid võrrelda, mis juhtub, kui mõni ohutusseade muutub.\n\nStsenaariumi lühikest eelvaadet näeb selle veebisaidi robotilabori lehel."
+  },
+  "tr": {
+    "title": "Robot Laboratuvarı'na bakış: Sanal bir fabrikada teslimat robotu",
+    "cover_alt": "İşaretli yaya yolunda bir kişinin önünde duran simüle edilmiş teslimat robotu",
+    "summary": "Öğrencilerin bir robotun çevresini haritalamasını, rota planlamasını ve insanlara tepki vermesini izlediği senaryoya ilk bakış.",
+    "body": "Robot Laboratuvarı, öğrencilerin sanal bir fabrikada güvenli robotik çalışacağı yer. İlk senaryo, çevresini haritalayan, rota planlayan ve önünden bir kişi geçtiğinde yavaşlayan ya da duran bir teslimat robotunu izliyor.\n\nÖğrenciler robotun neyi algıladığını ve neden beklemeye karar verdiğini görebiliyor. Sonraki senaryolar engeller, kötü görüş koşulları ve siber güvenlik riskleri ekleyecek; böylece bir güvenlik ayarı değiştiğinde ne olduğu karşılaştırılabilecek.\n\nSenaryonun kısa bir önizlemesi bu sitenin Robot Laboratuvarı sayfasında yer alıyor."
+  },
+  "el": {
+    "title": "Μέσα στο Robot Lab: ένα ρομπότ διανομής σε ένα εικονικό εργοστάσιο",
+    "cover_alt": "Προσομοιωμένο ρομπότ διανομής σταματά μπροστά σε άνθρωπο σε σημαδεμένη διάβαση",
+    "summary": "Μια πρώτη ματιά στο σενάριο όπου οι εκπαιδευόμενοι βλέπουν ένα ρομπότ να χαρτογραφεί τον χώρο, να σχεδιάζει διαδρομή και να αντιδρά στους ανθρώπους.",
+    "body": "Στο Robot Lab οι εκπαιδευόμενοι εξασκούνται στην ασφαλή ρομποτική μέσα σε ένα εικονικό εργοστάσιο. Το πρώτο σενάριο ακολουθεί ένα ρομπότ διανομής που χαρτογραφεί τον χώρο, σχεδιάζει διαδρομή και επιβραδύνει ή σταματά όταν ένας άνθρωπος περνά μπροστά του.\n\nΟι εκπαιδευόμενοι βλέπουν τι αντιλαμβάνεται το ρομπότ και γιατί αποφασίζει να περιμένει. Τα επόμενα σενάρια θα προσθέσουν εμπόδια, κακή ορατότητα και κινδύνους κυβερνοασφάλειας, ώστε να συγκρίνουν τι συμβαίνει όταν αλλάζει μια ρύθμιση ασφαλείας.\n\nΜια σύντομη προεπισκόπηση του σεναρίου υπάρχει στη σελίδα Robot Lab αυτού του ιστότοπου."
+  }
+}

@@ -266,6 +266,7 @@ function makePost(ctx) {
       category: CATEGORIES.includes(category) ? category : "",
       author: clean(shared.author),
       organisation: clean(shared.organisation),
+      sample: shared.sample === true,   // made-up example for the preview: the site marks it as such
       cover,
       i18n,
     };

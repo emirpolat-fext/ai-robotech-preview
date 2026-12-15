@@ -1,0 +1,45 @@
+{
+  "en": {
+    "title": "Save the date: first student workshop in spring 2027",
+    "date": "2026-12-10",
+    "status": "published",
+    "sample": true,
+    "category": "events",
+    "author": "",
+    "organisation": "AI.ROBOTECH Consortium",
+    "cover": "/content/media/simulation-at-screen.jpg",
+    "cover_alt": "Two people discussing a robot simulation on a screen",
+    "summary": "Students from the partner universities will try the first Robot Lab scenarios together and give feedback on the learning modules.",
+    "body": "In spring 2027, students from the partner universities will meet online for the first AI.ROBOTECH student workshop. In small international teams, they will work through the first Robot Lab scenarios and tell the partners what helped them learn and what was unclear.\n\nTheir feedback goes straight into the next version of the learning modules. The date, programme and registration will be announced here."
+  },
+  "de": {
+    "title": "Vormerken: erster Studierenden-Workshop im Frühjahr 2027",
+    "cover_alt": "Zwei Personen besprechen eine Robotersimulation am Bildschirm",
+    "summary": "Studierende der Partneruniversitäten probieren gemeinsam die ersten Robot-Lab-Szenarien aus und geben Rückmeldung zu den Lernmodulen.",
+    "body": "Im Frühjahr 2027 treffen sich Studierende der Partneruniversitäten online zum ersten AI.ROBOTECH-Studierenden-Workshop. In kleinen internationalen Teams bearbeiten sie die ersten Robot-Lab-Szenarien und sagen den Partnern, was ihnen beim Lernen geholfen hat und was unklar war.\n\nIhre Rückmeldungen fließen direkt in die nächste Fassung der Lernmodule ein. Termin, Programm und Anmeldung werden hier bekannt gegeben."
+  },
+  "it": {
+    "title": "Da segnare in agenda: primo workshop per studenti nella primavera 2027",
+    "cover_alt": "Due persone discutono una simulazione robotica su uno schermo",
+    "summary": "Gli studenti delle università partner proveranno insieme i primi scenari del Robot Lab e daranno un riscontro sui moduli didattici.",
+    "body": "Nella primavera 2027 gli studenti delle università partner si incontreranno online per il primo workshop studentesco di AI.ROBOTECH. In piccoli gruppi internazionali affronteranno i primi scenari del Robot Lab e diranno ai partner che cosa li ha aiutati a imparare e che cosa non era chiaro.\n\nIl loro riscontro confluirà direttamente nella versione successiva dei moduli didattici. Data, programma e iscrizioni saranno annunciati qui."
+  },
+  "et": {
+    "title": "Märgi kalendrisse: esimene üliõpilaste töötuba 2027. aasta kevadel",
+    "cover_alt": "Kaks inimest arutavad ekraanil robotisimulatsiooni",
+    "summary": "Partnerülikoolide üliõpilased proovivad koos esimesi robotilabori stsenaariume ja annavad õppemoodulite kohta tagasisidet.",
+    "body": "2027. aasta kevadel kohtuvad partnerülikoolide üliõpilased veebis AI.ROBOTECHi esimeses üliõpilaste töötoas. Väikestes rahvusvahelistes meeskondades läbivad nad esimesed robotilabori stsenaariumid ja räägivad partneritele, mis aitas neil õppida ja mis jäi ebaselgeks.\n\nNende tagasiside jõuab otse õppemoodulite järgmisse versiooni. Kuupäevast, programmist ja registreerimisest antakse teada siin."
+  },
+  "tr": {
+    "title": "Takviminize ekleyin: İlk öğrenci çalıştayı 2027 baharında",
+    "cover_alt": "Ekrandaki bir robot simülasyonunu tartışan iki kişi",
+    "summary": "Ortak üniversitelerin öğrencileri ilk Robot Laboratuvarı senaryolarını birlikte deneyecek ve öğrenme modülleri hakkında geri bildirim verecek.",
+    "body": "2027 baharında ortak üniversitelerin öğrencileri, ilk AI.ROBOTECH öğrenci çalıştayı için çevrim içi bir araya gelecek. Küçük uluslararası ekipler hâlinde ilk Robot Laboratuvarı senaryolarını tamamlayacak ve ortaklara öğrenmelerine neyin yardımcı olduğunu, neyin belirsiz kaldığını anlatacaklar.\n\nGeri bildirimleri doğrudan öğrenme modüllerinin bir sonraki sürümüne yansıyacak. Tarih, program ve kayıt bilgileri burada duyurulacak."
+  },
+  "el": {
+    "title": "Σημειώστε την ημερομηνία: πρώτο εργαστήριο φοιτητών την άνοιξη του 2027",
+    "cover_alt": "Δύο άνθρωποι συζητούν μια προσομοίωση ρομπότ σε οθόνη",
+    "summary": "Φοιτητές από τα συνεργαζόμενα πανεπιστήμια θα δοκιμάσουν μαζί τα πρώτα σενάρια του Robot Lab και θα δώσουν σχόλια για τις εκπαιδευτικές ενότητες.",
+    "body": "Την άνοιξη του 2027, φοιτητές από τα συνεργαζόμενα πανεπιστήμια θα συναντηθούν διαδικτυακά στο πρώτο εργαστήριο φοιτητών του AI.ROBOTECH. Σε μικρές διεθνείς ομάδες θα δουλέψουν τα πρώτα σενάρια του Robot Lab και θα πουν στους εταίρους τι τους βοήθησε να μάθουν και τι δεν ήταν σαφές.\n\nΤα σχόλιά τους θα περάσουν απευθείας στην επόμενη έκδοση των εκπαιδευτικών ενοτήτων. Η ημερομηνία, το πρόγραμμα και η εγγραφή θα ανακοινωθούν εδώ."
+  }
+}

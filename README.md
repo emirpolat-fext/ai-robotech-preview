@@ -59,6 +59,10 @@ and put its address in `admin/config.yml` under `backend: base_url`.
 5. To change a published article, edit it and *Save* again. The list, the article page and the share preview all come from the same entry.
    To take it off the website, set it back to Draft.
 
+**Sample articles.** Five articles are made-up examples that show how the blog looks with more content
+(*Sample article* is ticked). The site marks them "Sample" on the card and on the article page. Delete them, or untick
+*Sample article* and rewrite them, once real articles are published. The Vienna kick-off article is real.
+
 The address of an article is made from its title when it is first saved (for example `kick-off-meeting-in-vienna`).
 It does not change later, so shared links keep working.
 
