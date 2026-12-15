@@ -1,0 +1,14 @@
+{
+  "en": {
+    "title": "Preview test: draft to published",
+    "date": "2026-12-15",
+    "status": "draft",
+    "category": "news",
+    "author": "",
+    "organisation": "",
+    "cover": "",
+    "cover_alt": "",
+    "summary": "Temporary entry to test the publishing flow. It will be removed.",
+    "body": "Temporary entry to test the publishing flow."
+  }
+}
