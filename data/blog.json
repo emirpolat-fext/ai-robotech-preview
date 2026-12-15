@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "preview-test-draft-to-published",
+   "date": "2026-12-15",
+   "category": "news",
+   "author": "",
+   "organisation": "",
+   "cover": null,
+   "i18n": {
+    "en": {
+     "title": "Preview test: draft to published",
+     "summary": "Temporary entry to test the publishing flow. It will be removed.",
+     "alt": "",
+     "html": "<p>Temporary entry to test the publishing flow.</p>"
+    }
+   }
+  },
+  {
    "slug": "kick-off-meeting-in-vienna",
    "date": "2026-11-11",
    "category": "events",
