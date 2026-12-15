@@ -1,0 +1,167 @@
+# Content editor for the AI.ROBOTECH preview, opened at <site>/admin/ (Sveltia CMS, https://sveltiacms.app).
+#
+# Saving an entry makes a commit on the main branch of this repository. The workflow
+# .github/workflows/publish.yml then rebuilds the public site from it, with published entries only:
+# an entry whose Visibility is "Draft" is never part of the website.
+backend:
+  name: github
+  repo: emirpolat-fext/ai-robotech-preview
+  branch: main
+  # "Sign in with GitHub" needs a small sign-in service (Sveltia CMS Authenticator). Until it exists, team
+  # members sign in with a personal access token. See README.md, "Content editor".
+  # base_url: https://ai-robotech-cms-auth.<account>.workers.dev
+
+site_url: https://emirpolat-fext.github.io/ai-robotech-preview/
+display_url: https://emirpolat-fext.github.io/ai-robotech-preview/
+logo_url: https://emirpolat-fext.github.io/ai-robotech-preview/brand/ai_robotech_logo_colour.svg
+
+# Addresses of new entries are made from the English title: lowercase ASCII letters, digits and dashes
+# ("Kick-off in Wien: Tag 1" -> kick-off-in-wien-tag-1). They do not change when the title changes later.
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: "-"
+
+media_folder: content/media
+public_folder: /content/media
+
+# Every language in one file per entry. English is required; the other languages are optional and fall
+# back to English on the website until they are filled in.
+i18n:
+  structure: single_file
+  locales: [en, de, it, et, tr, el]
+  default_locale: en
+
+collections:
+  - name: posts
+    label: Blog articles
+    label_singular: Article
+    description: >-
+      Articles on the Blog. Set Visibility to "Published" and save to put an article on the website (it
+      appears within a few minutes). Drafts are saved but never shown on the website.
+    folder: content/posts
+    format: json
+    create: true
+    delete: true
+    i18n: true
+    slug: "{{slug}}"
+    identifier_field: title
+    summary: "{{title}} · {{date}} · {{status}}"
+    sortable_fields: [date, title, status]
+    fields:
+      - name: title
+        label: Title
+        widget: string
+        i18n: true
+        required: [en]
+      - name: summary
+        label: Summary
+        widget: text
+        i18n: true
+        required: [en]
+        hint: One or two sentences. Shown on the card and in link previews (LinkedIn).
+      - name: date
+        label: Date
+        widget: datetime
+        time_format: false
+        format: YYYY-MM-DD
+        default: "{{now}}"
+      - name: status
+        label: Visibility
+        widget: select
+        default: draft
+        options:
+          - { label: "Draft – not on the website", value: draft }
+          - { label: "Published – on the website", value: published }
+      - name: category
+        label: Category
+        widget: select
+        default: news
+        options:
+          - { label: News, value: news }
+          - { label: Events, value: events }
+          - { label: Results, value: results }
+          - { label: Press, value: press }
+      - name: author
+        label: Author
+        widget: string
+        required: false
+      - name: organisation
+        label: Organisation
+        widget: string
+        required: false
+        hint: For example TU Wien.
+      - name: cover
+        label: Cover picture
+        widget: image
+        required: false
+        hint: >-
+          A landscape photo, at least 1200 px wide, that you may publish. It is cut to 3:2 on cards and
+          16:9 on the article page. Without one, the AI.ROBOTECH picture is used.
+      - name: cover_alt
+        label: Cover description (alt text)
+        widget: string
+        i18n: true
+        required: false
+        hint: What the picture shows, for people who cannot see it. Required if there is a cover.
+      - name: body
+        label: Text
+        widget: markdown
+        i18n: true
+        required: [en]
+
+  - name: deliverables
+    label: Deliverables
+    label_singular: Deliverable
+    description: >-
+      Approved public project documents, listed under Plan & results → Deliverables. Only published ones
+      are shown. Do not add planned results here, only documents that have been approved for publication.
+    folder: content/deliverables
+    format: json
+    create: true
+    delete: true
+    i18n: true
+    slug: "{{slug}}"
+    identifier_field: title
+    summary: "{{code}} {{title}} · {{status}}"
+    media_folder: /content/documents
+    public_folder: /content/documents
+    fields:
+      - name: title
+        label: Title
+        widget: string
+        i18n: true
+        required: [en]
+      - name: code
+        label: Document code
+        widget: string
+        required: false
+        hint: For example D2.1.
+      - name: description
+        label: Short description
+        widget: text
+        i18n: true
+        required: false
+      - name: date
+        label: Date
+        widget: datetime
+        time_format: false
+        format: YYYY-MM-DD
+        default: "{{now}}"
+      - name: status
+        label: Visibility
+        widget: select
+        default: draft
+        options:
+          - { label: "Draft – not on the website", value: draft }
+          - { label: "Published – on the website", value: published }
+      - name: file
+        label: File
+        widget: file
+        required: false
+        hint: The approved document, preferably PDF.
+      - name: url
+        label: Link instead of a file
+        widget: string
+        required: false
+        hint: Only if the document is published elsewhere (for example Zenodo). Must start with https://.

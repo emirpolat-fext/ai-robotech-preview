@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI.ROBOTECH · Content editor</title>
+<link rel="icon" href="../favicon.ico">
+</head>
+<body>
+<!-- Sveltia CMS, a fixed version (MIT licence). Settings: config.yml next to this file. -->
+<script src="https://unpkg.com/@sveltia/cms@5.8.0/dist/sveltia-cms.js"></script>
+<script>
+  // The preview next to the editor uses the site's colours and reading width.
+  window.CMS?.registerPreviewStyle(`
+    body { background: #F7F6F3; color: #20212B; font-family: 'Space Grotesk', system-ui, sans-serif; }
+    h1, h2, h3 { color: #20212B; letter-spacing: -.02em; }
+    p, li { max-width: 42em; font-size: 18px; line-height: 1.7; }
+    a { color: #20212B; text-decoration-color: #FF004F; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+    blockquote { margin: 0; padding-left: 22px; border-left: 2px solid #FF004F; }
+    img { max-width: 100%; height: auto; }
+  `, { raw: true });
+</script>
+</body>
+</html>
