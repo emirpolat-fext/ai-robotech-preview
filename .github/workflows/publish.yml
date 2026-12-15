@@ -1,0 +1,65 @@
+# Publishes the preview at https://emirpolat-fext.github.io/ai-robotech-preview/
+#
+# Runs after every change on main: a save in the content editor (admin/), or a new site build pushed by
+# hand. It builds the public site with published entries only and puts it on the gh-pages branch, which
+# GitHub Pages serves. This repository has no connection to ai-robotech.eu or its deployment.
+name: Publish the preview
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write   # push the built site to gh-pages
+  pages: write      # ask GitHub Pages to rebuild
+
+concurrency:
+  group: publish-preview
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check the content build
+        run: node tools/test-content.mjs
+
+      - name: Check the newsletter service
+        run: node newsletter-service/test.mjs
+
+      - name: Build the site (published entries only)
+        run: node tools/build-content.mjs --out _site
+
+      - name: Put the site on gh-pages
+        run: |
+          git fetch --depth=1 origin gh-pages
+          git worktree add --detach out FETCH_HEAD
+          cd out
+          git rm -rq --ignore-unmatch .
+          cp -R ../_site/. .
+          touch .nojekyll
+          printf '* -text\n' > .gitattributes
+          git add -A
+          if git diff --cached --quiet; then
+            echo "The site has not changed."
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Publish ${GITHUB_SHA::7} from main"
+          git push origin HEAD:gh-pages
+
+      - name: Ask GitHub Pages to rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsS -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/pages/builds" \
+            || echo "::notice::GitHub did not take the rebuild request; the push to gh-pages normally starts one anyway."

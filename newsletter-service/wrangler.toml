@@ -1,0 +1,12 @@
+# Cloudflare Worker for the newsletter form. Deploy: npx wrangler deploy (inside this folder).
+# The Brevo key is a secret and is never written here: npx wrangler secret put BREVO_API_KEY
+name = "ai-robotech-newsletter"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://emirpolat-fext.github.io"
+# Fill in from Brevo (Contacts > Lists, and Templates). For the preview use a separate test list.
+BREVO_LIST_ID = ""
+BREVO_DOI_TEMPLATE_ID = ""
+CONFIRMED_URL = "https://emirpolat-fext.github.io/ai-robotech-preview/#en-blog"

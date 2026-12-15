@@ -1,0 +1,39 @@
+{
+  "en": {
+    "title": "Kick-off meeting in Vienna",
+    "date": "2026-11-11",
+    "status": "published",
+    "category": "events",
+    "author": "",
+    "organisation": "",
+    "cover": "",
+    "cover_alt": "",
+    "summary": "The seven AI.ROBOTECH partners from six countries met at TU Wien on 29–30 October 2026 to start the project.",
+    "body": "On 29–30 October 2026, the seven AI.ROBOTECH partners from six countries met in Vienna for the project kick-off meeting, hosted by TU Wien. The meeting gave the team the opportunity to get to know each other, exchange perspectives and plan the joint work.\n\nA laboratory visit and a demonstration of the GIGABOT platform brought robotics and simulation into practice. Over the next three years, the partners will develop learning materials, simulation scenarios and teaching approaches covering autonomous navigation, perception, human–robot interaction, safety and cybersecurity."
+  },
+  "de": {
+    "title": "Auftakttreffen in Wien",
+    "summary": "Die sieben AI.ROBOTECH-Partner aus sechs Ländern trafen sich am 29. und 30. Oktober 2026 an der TU Wien zum Projektauftakt.",
+    "body": "Am 29. und 30. Oktober 2026 trafen sich die sieben AI.ROBOTECH-Partner aus sechs Ländern zum Projektauftakt in Wien, ausgerichtet von der TU Wien. Das Treffen bot die Gelegenheit, das Team kennenzulernen, Perspektiven auszutauschen und die gemeinsame Arbeit zu planen.\n\nEin Laborbesuch und eine Vorführung der GIGABOT-Plattform zeigten Robotik und Simulation in der Praxis. In den kommenden drei Jahren entwickeln die Partner Lernmaterialien, Simulationsszenarien und Lehransätze zu autonomer Navigation, Wahrnehmung, Mensch-Roboter-Interaktion, Sicherheit und Cybersicherheit."
+  },
+  "it": {
+    "title": "Riunione di avvio a Vienna",
+    "summary": "Il 29 e 30 ottobre 2026 i sette partner di AI.ROBOTECH provenienti da sei paesi si sono riuniti alla TU Wien per l'avvio del progetto.",
+    "body": "Il 29 e 30 ottobre 2026 i sette partner di AI.ROBOTECH provenienti da sei paesi si sono riuniti a Vienna per la riunione di avvio del progetto, ospitata dalla TU Wien. L'incontro ha offerto l'occasione di conoscere il team, scambiare punti di vista e pianificare il lavoro comune.\n\nUna visita al laboratorio e una dimostrazione della piattaforma GIGABOT hanno mostrato in pratica la robotica e la simulazione. Nei prossimi tre anni i partner svilupperanno materiali didattici, scenari di simulazione e approcci didattici su navigazione autonoma, percezione, interazione uomo-robot, sicurezza e cybersicurezza."
+  },
+  "et": {
+    "title": "Avakoosolek Viinis",
+    "summary": "AI.ROBOTECHi seitse partnerit kuuest riigist kohtusid 29.–30. oktoobril 2026 TU Wienis projekti avakoosolekul.",
+    "body": "29.–30. oktoobril 2026 kohtusid AI.ROBOTECHi seitse partnerit kuuest riigist Viinis projekti avakoosolekul, mille korraldas TU Wien. Kohtumine andis meeskonnale võimaluse üksteisega tutvuda, mõtteid vahetada ja ühist tööd kavandada.\n\nLaborikülastus ja GIGABOTi platvormi esitlus näitasid robootikat ja simulatsiooni praktikas. Järgmise kolme aasta jooksul töötavad partnerid välja õppematerjale, simulatsioonistsenaariume ja õpetamisviise autonoomse navigeerimise, taju, inimese ja roboti koostoime, ohutuse ning küberturbe teemadel."
+  },
+  "tr": {
+    "title": "Viyana'da açılış toplantısı",
+    "summary": "Altı ülkeden yedi AI.ROBOTECH ortağı, projeyi başlatmak için 29–30 Ekim 2026'da TU Wien'de bir araya geldi.",
+    "body": "29–30 Ekim 2026 tarihlerinde altı ülkeden yedi AI.ROBOTECH ortağı, TU Wien ev sahipliğinde düzenlenen proje açılış toplantısı için Viyana'da bir araya geldi. Toplantı, ekibin tanışması, görüş alışverişinde bulunması ve ortak çalışmaları planlaması için fırsat sundu.\n\nLaboratuvar ziyareti ve GIGABOT platformunun tanıtımı, robotik ve simülasyonu uygulamada gösterdi. Önümüzdeki üç yıl boyunca ortaklar; otonom navigasyon, algılama, insan–robot etkileşimi, güvenlik ve siber güvenlik konularında öğrenme materyalleri, simülasyon senaryoları ve öğretim yaklaşımları geliştirecek."
+  },
+  "el": {
+    "title": "Εναρκτήρια συνάντηση στη Βιέννη",
+    "summary": "Οι επτά εταίροι του AI.ROBOTECH από έξι χώρες συναντήθηκαν στο TU Wien στις 29–30 Οκτωβρίου 2026 για την έναρξη του έργου.",
+    "body": "Στις 29–30 Οκτωβρίου 2026 οι επτά εταίροι του AI.ROBOTECH από έξι χώρες συναντήθηκαν στη Βιέννη για την εναρκτήρια συνάντηση του έργου, με οικοδεσπότη το TU Wien. Η συνάντηση έδωσε στην ομάδα την ευκαιρία να γνωριστεί, να ανταλλάξει απόψεις και να σχεδιάσει την κοινή εργασία.\n\nΜια επίσκεψη στο εργαστήριο και μια επίδειξη της πλατφόρμας GIGABOT έφεραν τη ρομποτική και την προσομοίωση στην πράξη. Τα επόμενα τρία χρόνια οι εταίροι θα αναπτύξουν εκπαιδευτικό υλικό, σενάρια προσομοίωσης και διδακτικές προσεγγίσεις για την αυτόνομη πλοήγηση, την αντίληψη, την αλληλεπίδραση ανθρώπου–ρομπότ, την ασφάλεια και την κυβερνοασφάλεια."
+  }
+}
