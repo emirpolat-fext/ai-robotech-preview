@@ -1,11 +1,165 @@
 {
  "posts": [
   {
+   "slug": "first-student-workshop-spring-2027",
+   "date": "2026-12-10",
+   "category": "events",
+   "author": "",
+   "organisation": "AI.ROBOTECH Consortium",
+   "sample": true,
+   "cover": {
+    "src": "media/simulation-at-screen.jpg",
+    "width": 1600,
+    "height": 1196
+   },
+   "i18n": {
+    "en": {
+     "title": "Save the date: first student workshop in spring 2027",
+     "summary": "Students from the partner universities will try the first Robot Lab scenarios together and give feedback on the learning modules.",
+     "alt": "Two people discussing a robot simulation on a screen",
+     "html": "<p>In spring 2027, students from the partner universities will meet online for the first AI.ROBOTECH student workshop. In small international teams, they will work through the first Robot Lab scenarios and tell the partners what helped them learn and what was unclear.</p>\n<p>Their feedback goes straight into the next version of the learning modules. The date, programme and registration will be announced here.</p>"
+    },
+    "de": {
+     "title": "Vormerken: erster Studierenden-Workshop im Frühjahr 2027",
+     "summary": "Studierende der Partneruniversitäten probieren gemeinsam die ersten Robot-Lab-Szenarien aus und geben Rückmeldung zu den Lernmodulen.",
+     "alt": "Zwei Personen besprechen eine Robotersimulation am Bildschirm",
+     "html": "<p>Im Frühjahr 2027 treffen sich Studierende der Partneruniversitäten online zum ersten AI.ROBOTECH-Studierenden-Workshop. In kleinen internationalen Teams bearbeiten sie die ersten Robot-Lab-Szenarien und sagen den Partnern, was ihnen beim Lernen geholfen hat und was unklar war.</p>\n<p>Ihre Rückmeldungen fließen direkt in die nächste Fassung der Lernmodule ein. Termin, Programm und Anmeldung werden hier bekannt gegeben.</p>"
+    },
+    "it": {
+     "title": "Da segnare in agenda: primo workshop per studenti nella primavera 2027",
+     "summary": "Gli studenti delle università partner proveranno insieme i primi scenari del Robot Lab e daranno un riscontro sui moduli didattici.",
+     "alt": "Due persone discutono una simulazione robotica su uno schermo",
+     "html": "<p>Nella primavera 2027 gli studenti delle università partner si incontreranno online per il primo workshop studentesco di AI.ROBOTECH. In piccoli gruppi internazionali affronteranno i primi scenari del Robot Lab e diranno ai partner che cosa li ha aiutati a imparare e che cosa non era chiaro.</p>\n<p>Il loro riscontro confluirà direttamente nella versione successiva dei moduli didattici. Data, programma e iscrizioni saranno annunciati qui.</p>"
+    },
+    "et": {
+     "title": "Märgi kalendrisse: esimene üliõpilaste töötuba 2027. aasta kevadel",
+     "summary": "Partnerülikoolide üliõpilased proovivad koos esimesi robotilabori stsenaariume ja annavad õppemoodulite kohta tagasisidet.",
+     "alt": "Kaks inimest arutavad ekraanil robotisimulatsiooni",
+     "html": "<ol><li>aasta kevadel kohtuvad partnerülikoolide üliõpilased veebis AI.ROBOTECHi esimeses üliõpilaste töötoas. Väikestes rahvusvahelistes meeskondades läbivad nad esimesed robotilabori stsenaariumid ja räägivad partneritele, mis aitas neil õppida ja mis jäi ebaselgeks.</li></ol>\n<p>Nende tagasiside jõuab otse õppemoodulite järgmisse versiooni. Kuupäevast, programmist ja registreerimisest antakse teada siin.</p>"
+    },
+    "tr": {
+     "title": "Takviminize ekleyin: İlk öğrenci çalıştayı 2027 baharında",
+     "summary": "Ortak üniversitelerin öğrencileri ilk Robot Laboratuvarı senaryolarını birlikte deneyecek ve öğrenme modülleri hakkında geri bildirim verecek.",
+     "alt": "Ekrandaki bir robot simülasyonunu tartışan iki kişi",
+     "html": "<p>2027 baharında ortak üniversitelerin öğrencileri, ilk AI.ROBOTECH öğrenci çalıştayı için çevrim içi bir araya gelecek. Küçük uluslararası ekipler hâlinde ilk Robot Laboratuvarı senaryolarını tamamlayacak ve ortaklara öğrenmelerine neyin yardımcı olduğunu, neyin belirsiz kaldığını anlatacaklar.</p>\n<p>Geri bildirimleri doğrudan öğrenme modüllerinin bir sonraki sürümüne yansıyacak. Tarih, program ve kayıt bilgileri burada duyurulacak.</p>"
+    },
+    "el": {
+     "title": "Σημειώστε την ημερομηνία: πρώτο εργαστήριο φοιτητών την άνοιξη του 2027",
+     "summary": "Φοιτητές από τα συνεργαζόμενα πανεπιστήμια θα δοκιμάσουν μαζί τα πρώτα σενάρια του Robot Lab και θα δώσουν σχόλια για τις εκπαιδευτικές ενότητες.",
+     "alt": "Δύο άνθρωποι συζητούν μια προσομοίωση ρομπότ σε οθόνη",
+     "html": "<p>Την άνοιξη του 2027, φοιτητές από τα συνεργαζόμενα πανεπιστήμια θα συναντηθούν διαδικτυακά στο πρώτο εργαστήριο φοιτητών του AI.ROBOTECH. Σε μικρές διεθνείς ομάδες θα δουλέψουν τα πρώτα σενάρια του Robot Lab και θα πουν στους εταίρους τι τους βοήθησε να μάθουν και τι δεν ήταν σαφές.</p>\n<p>Τα σχόλιά τους θα περάσουν απευθείας στην επόμενη έκδοση των εκπαιδευτικών ενοτήτων. Η ημερομηνία, το πρόγραμμα και η εγγραφή θα ανακοινωθούν εδώ.</p>"
+    }
+   }
+  },
+  {
+   "slug": "inside-the-robot-lab",
+   "date": "2026-12-03",
+   "category": "results",
+   "author": "",
+   "organisation": "AI.ROBOTECH Consortium",
+   "sample": true,
+   "cover": {
+    "src": "media/robot-lab-scenario.jpg",
+    "width": 1280,
+    "height": 720
+   },
+   "i18n": {
+    "en": {
+     "title": "Inside the Robot Lab: a delivery robot in a virtual factory",
+     "summary": "A first look at the scenario in which learners watch a robot map its surroundings, plan a route and react to people.",
+     "alt": "Simulated delivery robot stopping before a person on a marked walkway",
+     "html": "<p>The Robot Lab is where learners will practise safe robotics in a virtual factory. The first scenario follows a delivery robot as it maps its surroundings, plans a route and slows down or stops when a person crosses its path.</p>\n<p>Learners can see what the robot senses and why it decides to wait. Later scenarios will add obstacles, poor visibility and security risks, so learners can compare what happens when a safety setting changes.</p>\n<p>A short preview of the scenario is on the Robot Lab page of this website.</p>"
+    },
+    "de": {
+     "title": "Ein Blick ins Robot Lab: ein Lieferroboter in einer virtuellen Fabrik",
+     "summary": "Ein erster Blick auf das Szenario, in dem Lernende verfolgen, wie ein Roboter seine Umgebung kartiert, eine Route plant und auf Menschen reagiert.",
+     "alt": "Simulierter Lieferroboter hält vor einer Person auf einem markierten Fußweg",
+     "html": "<p>Im Robot Lab üben Lernende sichere Robotik in einer virtuellen Fabrik. Das erste Szenario begleitet einen Lieferroboter, der seine Umgebung kartiert, eine Route plant und langsamer wird oder anhält, wenn eine Person seinen Weg kreuzt.</p>\n<p>Lernende sehen, was der Roboter wahrnimmt und warum er wartet. Spätere Szenarien ergänzen Hindernisse, schlechte Sicht und Sicherheitsrisiken, damit Lernende vergleichen können, was passiert, wenn sich eine Sicherheitseinstellung ändert.</p>\n<p>Eine kurze Vorschau des Szenarios zeigt die Robot-Lab-Seite dieser Website.</p>"
+    },
+    "it": {
+     "title": "Dentro il Robot Lab: un robot di consegna in una fabbrica virtuale",
+     "summary": "Un primo sguardo allo scenario in cui chi impara osserva un robot che mappa l'ambiente, pianifica un percorso e reagisce alle persone.",
+     "alt": "Robot di consegna simulato che si ferma davanti a una persona su un passaggio segnato",
+     "html": "<p>Nel Robot Lab chi impara si esercita nella robotica sicura in una fabbrica virtuale. Il primo scenario segue un robot di consegna che mappa l&#39;ambiente, pianifica un percorso e rallenta o si ferma quando una persona gli attraversa la strada.</p>\n<p>Si vede che cosa percepisce il robot e perché decide di aspettare. Gli scenari successivi aggiungeranno ostacoli, scarsa visibilità e rischi per la sicurezza informatica, così da confrontare che cosa succede quando cambia un&#39;impostazione di sicurezza.</p>\n<p>Un&#39;anteprima dello scenario è nella pagina Robot Lab di questo sito.</p>"
+    },
+    "et": {
+     "title": "Pilk robotilaborisse: kullerrobot virtuaalses tehases",
+     "summary": "Esimene pilk stsenaariumile, kus õppijad jälgivad, kuidas robot oma ümbruse kaardistab, teekonna planeerib ja inimestele reageerib.",
+     "alt": "Simuleeritud kullerrobot peatub märgistatud käigurajal inimese ees",
+     "html": "<p>Robotilaboris harjutavad õppijad ohutut robootikat virtuaalses tehases. Esimene stsenaarium jälgib kullerrobotit, mis kaardistab oma ümbruse, planeerib teekonna ning aeglustab või peatub, kui inimene tema teed ületab.</p>\n<p>Õppijad näevad, mida robot tajub ja miks ta otsustab oodata. Hilisemad stsenaariumid lisavad takistusi, halba nähtavust ja turvariske, et õppijad saaksid võrrelda, mis juhtub, kui mõni ohutusseade muutub.</p>\n<p>Stsenaariumi lühikest eelvaadet näeb selle veebisaidi robotilabori lehel.</p>"
+    },
+    "tr": {
+     "title": "Robot Laboratuvarı'na bakış: Sanal bir fabrikada teslimat robotu",
+     "summary": "Öğrencilerin bir robotun çevresini haritalamasını, rota planlamasını ve insanlara tepki vermesini izlediği senaryoya ilk bakış.",
+     "alt": "İşaretli yaya yolunda bir kişinin önünde duran simüle edilmiş teslimat robotu",
+     "html": "<p>Robot Laboratuvarı, öğrencilerin sanal bir fabrikada güvenli robotik çalışacağı yer. İlk senaryo, çevresini haritalayan, rota planlayan ve önünden bir kişi geçtiğinde yavaşlayan ya da duran bir teslimat robotunu izliyor.</p>\n<p>Öğrenciler robotun neyi algıladığını ve neden beklemeye karar verdiğini görebiliyor. Sonraki senaryolar engeller, kötü görüş koşulları ve siber güvenlik riskleri ekleyecek; böylece bir güvenlik ayarı değiştiğinde ne olduğu karşılaştırılabilecek.</p>\n<p>Senaryonun kısa bir önizlemesi bu sitenin Robot Laboratuvarı sayfasında yer alıyor.</p>"
+    },
+    "el": {
+     "title": "Μέσα στο Robot Lab: ένα ρομπότ διανομής σε ένα εικονικό εργοστάσιο",
+     "summary": "Μια πρώτη ματιά στο σενάριο όπου οι εκπαιδευόμενοι βλέπουν ένα ρομπότ να χαρτογραφεί τον χώρο, να σχεδιάζει διαδρομή και να αντιδρά στους ανθρώπους.",
+     "alt": "Προσομοιωμένο ρομπότ διανομής σταματά μπροστά σε άνθρωπο σε σημαδεμένη διάβαση",
+     "html": "<p>Στο Robot Lab οι εκπαιδευόμενοι εξασκούνται στην ασφαλή ρομποτική μέσα σε ένα εικονικό εργοστάσιο. Το πρώτο σενάριο ακολουθεί ένα ρομπότ διανομής που χαρτογραφεί τον χώρο, σχεδιάζει διαδρομή και επιβραδύνει ή σταματά όταν ένας άνθρωπος περνά μπροστά του.</p>\n<p>Οι εκπαιδευόμενοι βλέπουν τι αντιλαμβάνεται το ρομπότ και γιατί αποφασίζει να περιμένει. Τα επόμενα σενάρια θα προσθέσουν εμπόδια, κακή ορατότητα και κινδύνους κυβερνοασφάλειας, ώστε να συγκρίνουν τι συμβαίνει όταν αλλάζει μια ρύθμιση ασφαλείας.</p>\n<p>Μια σύντομη προεπισκόπηση του σεναρίου υπάρχει στη σελίδα Robot Lab αυτού του ιστότοπου.</p>"
+    }
+   }
+  },
+  {
+   "slug": "needs-analysis-robotics-skills",
+   "date": "2026-11-25",
+   "category": "news",
+   "author": "",
+   "organisation": "AI.ROBOTECH Consortium",
+   "sample": true,
+   "cover": {
+    "src": "media/automated-line.jpg",
+    "width": 1600,
+    "height": 1067
+   },
+   "i18n": {
+    "en": {
+     "title": "Needs analysis: which robotics skills matter most?",
+     "summary": "Students, lecturers and companies will be asked which skills in autonomous robotics they need. Their answers shape the learning modules.",
+     "alt": "Robot gripper in a blue-lit automated production line",
+     "html": "<p>Before the learning modules are written, the partners want to know what learners and employers actually need. A short questionnaire will ask students, lecturers and companies about their experience with autonomous robots, simulation and robot safety.</p>\n<p>The answers will be summarised in a needs analysis. It will decide which topics the modules cover first and at what level.</p>\n<p>The questionnaire will be announced here and on the project&#39;s LinkedIn page when it opens.</p>"
+    },
+    "de": {
+     "title": "Bedarfsanalyse: Welche Robotik-Kompetenzen zählen am meisten?",
+     "summary": "Studierende, Lehrende und Unternehmen werden gefragt, welche Kompetenzen in autonomer Robotik sie brauchen. Ihre Antworten prägen die Lernmodule.",
+     "alt": "Robotergreifer in einer blau beleuchteten automatisierten Fertigungslinie",
+     "html": "<p>Bevor die Lernmodule geschrieben werden, wollen die Partner wissen, was Lernende und Arbeitgeber tatsächlich brauchen. Ein kurzer Fragebogen fragt Studierende, Lehrende und Unternehmen nach ihren Erfahrungen mit autonomen Robotern, Simulation und Robotersicherheit.</p>\n<p>Die Antworten werden in einer Bedarfsanalyse zusammengefasst. Sie entscheidet, welche Themen die Module zuerst behandeln und auf welchem Niveau.</p>\n<p>Der Fragebogen wird hier und auf der LinkedIn-Seite des Projekts angekündigt, sobald er online ist.</p>"
+    },
+    "it": {
+     "title": "Analisi dei bisogni: quali competenze di robotica contano di più?",
+     "summary": "A studenti, docenti e aziende verrà chiesto di quali competenze di robotica autonoma hanno bisogno. Le risposte daranno forma ai moduli didattici.",
+     "alt": "Pinza robotica in una linea di produzione automatizzata illuminata di blu",
+     "html": "<p>Prima di scrivere i moduli didattici, i partner vogliono sapere di cosa hanno davvero bisogno studenti e datori di lavoro. Un breve questionario chiederà a studenti, docenti e aziende della loro esperienza con robot autonomi, simulazione e sicurezza dei robot.</p>\n<p>Le risposte saranno riassunte in un&#39;analisi dei bisogni, che stabilirà quali temi i moduli tratteranno per primi e a quale livello.</p>\n<p>Il questionario sarà annunciato qui e sulla pagina LinkedIn del progetto quando sarà disponibile.</p>"
+    },
+    "et": {
+     "title": "Vajaduste analüüs: millised robootikaoskused on kõige olulisemad?",
+     "summary": "Üliõpilastelt, õppejõududelt ja ettevõtetelt küsitakse, milliseid autonoomse robootika oskusi nad vajavad. Vastused kujundavad õppemooduleid.",
+     "alt": "Robotihaarats sinises valguses automatiseeritud tootmisliinil",
+     "html": "<p>Enne õppemoodulite kirjutamist tahavad partnerid teada, mida õppijad ja tööandjad tegelikult vajavad. Lühike küsimustik küsib üliõpilastelt, õppejõududelt ja ettevõtetelt nende kogemuste kohta autonoomsete robotite, simulatsiooni ja robotiohutusega.</p>\n<p>Vastused võetakse kokku vajaduste analüüsis. See otsustab, milliseid teemasid moodulid käsitlevad esimesena ja millisel tasemel.</p>\n<p>Küsimustikust antakse teada siin ja projekti LinkedIni lehel, kui see avaneb.</p>"
+    },
+    "tr": {
+     "title": "İhtiyaç analizi: Hangi robotik becerileri en önemli?",
+     "summary": "Öğrencilere, öğretim elemanlarına ve şirketlere otonom robotikte hangi becerilere ihtiyaç duydukları sorulacak. Yanıtlar öğrenme modüllerini şekillendirecek.",
+     "alt": "Mavi ışıklı otomatik bir üretim hattında robot tutucusu",
+     "html": "<p>Öğrenme modülleri yazılmadan önce ortaklar, öğrencilerin ve işverenlerin gerçekte neye ihtiyaç duyduğunu öğrenmek istiyor. Kısa bir anket; öğrencilere, öğretim elemanlarına ve şirketlere otonom robotlar, simülasyon ve robot güvenliği konusundaki deneyimlerini soracak.</p>\n<p>Yanıtlar bir ihtiyaç analizinde özetlenecek. Bu analiz, modüllerin hangi konuları önce ve hangi düzeyde ele alacağını belirleyecek.</p>\n<p>Anket açıldığında burada ve projenin LinkedIn sayfasında duyurulacak.</p>"
+    },
+    "el": {
+     "title": "Ανάλυση αναγκών: ποιες δεξιότητες ρομποτικής μετρούν περισσότερο;",
+     "summary": "Φοιτητές, διδάσκοντες και επιχειρήσεις θα ερωτηθούν ποιες δεξιότητες αυτόνομης ρομποτικής χρειάζονται. Οι απαντήσεις τους θα διαμορφώσουν τις εκπαιδευτικές ενότητες.",
+     "alt": "Ρομποτική αρπάγη σε αυτοματοποιημένη γραμμή παραγωγής με μπλε φωτισμό",
+     "html": "<p>Πριν γραφτούν οι εκπαιδευτικές ενότητες, οι εταίροι θέλουν να μάθουν τι πραγματικά χρειάζονται οι εκπαιδευόμενοι και οι εργοδότες. Ένα σύντομο ερωτηματολόγιο θα ρωτήσει φοιτητές, διδάσκοντες και επιχειρήσεις για την εμπειρία τους με αυτόνομα ρομπότ, προσομοίωση και ασφάλεια ρομπότ.</p>\n<p>Οι απαντήσεις θα συνοψιστούν σε μια ανάλυση αναγκών. Αυτή θα καθορίσει ποια θέματα θα καλύψουν πρώτα οι ενότητες και σε ποιο επίπεδο.</p>\n<p>Το ερωτηματολόγιο θα ανακοινωθεί εδώ και στη σελίδα του έργου στο LinkedIn όταν ανοίξει.</p>"
+    }
+   }
+  },
+  {
    "slug": "kick-off-meeting-in-vienna",
    "date": "2026-11-11",
    "category": "events",
    "author": "",
-   "organisation": "",
+   "organisation": "AI.ROBOTECH Consortium",
+   "sample": false,
    "cover": null,
    "i18n": {
     "en": {
@@ -43,6 +197,108 @@
      "summary": "Οι επτά εταίροι του AI.ROBOTECH από έξι χώρες συναντήθηκαν στο TU Wien στις 29–30 Οκτωβρίου 2026 για την έναρξη του έργου.",
      "alt": "",
      "html": "<p>Στις 29–30 Οκτωβρίου 2026 οι επτά εταίροι του AI.ROBOTECH από έξι χώρες συναντήθηκαν στη Βιέννη για την εναρκτήρια συνάντηση του έργου, με οικοδεσπότη το TU Wien. Η συνάντηση έδωσε στην ομάδα την ευκαιρία να γνωριστεί, να ανταλλάξει απόψεις και να σχεδιάσει την κοινή εργασία.</p>\n<p>Μια επίσκεψη στο εργαστήριο και μια επίδειξη της πλατφόρμας GIGABOT έφεραν τη ρομποτική και την προσομοίωση στην πράξη. Τα επόμενα τρία χρόνια οι εταίροι θα αναπτύξουν εκπαιδευτικό υλικό, σενάρια προσομοίωσης και διδακτικές προσεγγίσεις για την αυτόνομη πλοήγηση, την αντίληψη, την αλληλεπίδραση ανθρώπου–ρομπότ, την ασφάλεια και την κυβερνοασφάλεια.</p>"
+    }
+   }
+  },
+  {
+   "slug": "why-ros-2-and-simulation",
+   "date": "2026-10-20",
+   "category": "news",
+   "author": "",
+   "organisation": "AI.ROBOTECH Consortium",
+   "sample": true,
+   "cover": {
+    "src": "media/robot-render.jpg",
+    "width": 1628,
+    "height": 1086
+   },
+   "i18n": {
+    "en": {
+     "title": "Why the course builds on ROS 2 and simulation",
+     "summary": "Simulation first, safety always: learners test how a robot behaves before anything moves in a real space.",
+     "alt": "White mobile robot with a robot arm",
+     "html": "<p>Autonomous robots are tested long before they move among people. AI.ROBOTECH follows the same order in teaching: learners first build and test robot behaviour in simulation, where mistakes are safe and every situation can be repeated.</p>\n<p>The course uses ROS 2, the open framework that many research labs and companies use to connect sensors, planning and control. Learning with the same tools makes it easier to move from the course to real projects.</p>\n<h2>Simulation first, safety always</h2>\n<p>In simulation, learners can change one thing at a time: a person stepping into a corridor, a sensor that sees less in poor light, or a safety zone that is too small. They see the effect at once and understand why safety rules exist.</p>"
+    },
+    "de": {
+     "title": "Warum der Kurs auf ROS 2 und Simulation setzt",
+     "summary": "Erst simulieren, immer sicher: Lernende testen das Verhalten eines Roboters, bevor sich im realen Raum etwas bewegt.",
+     "alt": "Weißer mobiler Roboter mit Roboterarm",
+     "html": "<p>Autonome Roboter werden lange getestet, bevor sie sich zwischen Menschen bewegen. AI.ROBOTECH folgt in der Lehre derselben Reihenfolge: Lernende entwickeln und testen Roboterverhalten zuerst in der Simulation, wo Fehler gefahrlos sind und jede Situation wiederholt werden kann.</p>\n<p>Der Kurs nutzt ROS 2, das offene Framework, mit dem viele Forschungslabore und Unternehmen Sensorik, Planung und Steuerung verbinden. Wer mit denselben Werkzeugen lernt, findet leichter den Weg vom Kurs in echte Projekte.</p>\n<h2>Erst simulieren, immer sicher</h2>\n<p>In der Simulation lässt sich jeweils eine Sache ändern: eine Person, die in einen Gang tritt, ein Sensor, der bei schlechtem Licht weniger sieht, oder eine zu kleine Schutzzone. Die Wirkung ist sofort sichtbar – und damit auch, warum es Sicherheitsregeln gibt.</p>"
+    },
+    "it": {
+     "title": "Perché il corso si basa su ROS 2 e sulla simulazione",
+     "summary": "Prima la simulazione, sempre la sicurezza: chi impara prova il comportamento del robot prima che qualcosa si muova in uno spazio reale.",
+     "alt": "Robot mobile bianco con braccio robotico",
+     "html": "<p>I robot autonomi vengono testati a lungo prima di muoversi tra le persone. AI.ROBOTECH segue lo stesso ordine nella didattica: chi impara sviluppa e prova il comportamento del robot prima in simulazione, dove gli errori non sono pericolosi e ogni situazione si può ripetere.</p>\n<p>Il corso usa ROS 2, il framework aperto con cui molti laboratori di ricerca e aziende collegano sensori, pianificazione e controllo. Imparare con gli stessi strumenti rende più facile il passaggio dal corso ai progetti reali.</p>\n<h2>Prima la simulazione, sempre la sicurezza</h2>\n<p>In simulazione si può cambiare una cosa alla volta: una persona che entra in un corridoio, un sensore che vede meno con poca luce, una zona di sicurezza troppo piccola. L&#39;effetto è subito visibile, e si capisce perché esistono le regole di sicurezza.</p>"
+    },
+    "et": {
+     "title": "Miks kursus tugineb ROS 2-le ja simulatsioonile",
+     "summary": "Kõigepealt simulatsioon, alati ohutus: õppijad katsetavad roboti käitumist enne, kui päris ruumis midagi liigub.",
+     "alt": "Valge robotkäega mobiilne robot",
+     "html": "<p>Autonoomseid roboteid katsetatakse kaua enne, kui need inimeste keskel liiguvad. AI.ROBOTECH järgib õpetamisel sama järjekorda: õppijad loovad ja katsetavad roboti käitumist kõigepealt simulatsioonis, kus vead on ohutud ja iga olukorda saab korrata.</p>\n<p>Kursusel kasutatakse ROS 2-te – avatud raamistikku, millega paljud uurimislaborid ja ettevõtted ühendavad andurid, planeerimise ja juhtimise. Samade tööriistadega õppides on kursuselt päris projektidesse lihtsam üle minna.</p>\n<h2>Kõigepealt simulatsioon, alati ohutus</h2>\n<p>Simulatsioonis saab muuta korraga üht asja: koridori astuvat inimest, hämaras halvemini nägevat andurit või liiga väikest ohutsooni. Mõju on kohe näha ja selgub, miks ohutusreeglid on olemas.</p>"
+    },
+    "tr": {
+     "title": "Ders neden ROS 2 ve simülasyon üzerine kurulu?",
+     "summary": "Önce simülasyon, her zaman güvenlik: Öğrenciler robotun davranışını, gerçek bir ortamda hiçbir şey hareket etmeden önce test eder.",
+     "alt": "Robot kollu beyaz mobil robot",
+     "html": "<p>Otonom robotlar, insanların arasında hareket etmeden çok önce test edilir. AI.ROBOTECH derslerde de aynı sırayı izler: Öğrenciler robot davranışını önce simülasyonda kurar ve dener. Burada hatalar tehlikesizdir ve her durum tekrar edilebilir.</p>\n<p>Ders, birçok araştırma laboratuvarının ve şirketin sensörleri, planlamayı ve kontrolü birbirine bağlamak için kullandığı açık çerçeve ROS 2&#39;yi kullanır. Aynı araçlarla öğrenmek, dersten gerçek projelere geçişi kolaylaştırır.</p>\n<h2>Önce simülasyon, her zaman güvenlik</h2>\n<p>Simülasyonda her seferinde tek bir şey değiştirilebilir: koridora adım atan bir kişi, loş ışıkta daha az gören bir sensör ya da fazla küçük bir güvenlik bölgesi. Sonuç hemen görülür ve güvenlik kurallarının neden var olduğu anlaşılır.</p>"
+    },
+    "el": {
+     "title": "Γιατί το μάθημα βασίζεται στο ROS 2 και στην προσομοίωση",
+     "summary": "Πρώτα προσομοίωση, πάντα ασφάλεια: οι εκπαιδευόμενοι δοκιμάζουν τη συμπεριφορά του ρομπότ πριν κινηθεί οτιδήποτε σε πραγματικό χώρο.",
+     "alt": "Λευκό κινητό ρομπότ με ρομποτικό βραχίονα",
+     "html": "<p>Τα αυτόνομα ρομπότ δοκιμάζονται πολύ πριν κινηθούν ανάμεσα σε ανθρώπους. Το AI.ROBOTECH ακολουθεί την ίδια σειρά και στη διδασκαλία: οι εκπαιδευόμενοι αναπτύσσουν και δοκιμάζουν πρώτα τη συμπεριφορά του ρομπότ σε προσομοίωση, όπου τα λάθη δεν είναι επικίνδυνα και κάθε κατάσταση μπορεί να επαναληφθεί.</p>\n<p>Το μάθημα χρησιμοποιεί το ROS 2, το ανοιχτό πλαίσιο με το οποίο πολλά ερευνητικά εργαστήρια και εταιρείες συνδέουν αισθητήρες, σχεδιασμό και έλεγχο. Η μάθηση με τα ίδια εργαλεία διευκολύνει τη μετάβαση από το μάθημα σε πραγματικά έργα.</p>\n<h2>Πρώτα προσομοίωση, πάντα ασφάλεια</h2>\n<p>Στην προσομοίωση μπορεί να αλλάξει ένα πράγμα κάθε φορά: ένας άνθρωπος που μπαίνει σε έναν διάδρομο, ένας αισθητήρας που βλέπει λιγότερα σε χαμηλό φωτισμό ή μια ζώνη ασφαλείας που είναι πολύ μικρή. Το αποτέλεσμα φαίνεται αμέσως και γίνεται κατανοητό γιατί υπάρχουν οι κανόνες ασφαλείας.</p>"
+    }
+   }
+  },
+  {
+   "slug": "ai-robotech-starts",
+   "date": "2026-10-01",
+   "category": "press",
+   "author": "",
+   "organisation": "AI.ROBOTECH Consortium",
+   "sample": true,
+   "cover": {
+    "src": "media/partner-map.jpg",
+    "width": 1656,
+    "height": 1104
+   },
+   "i18n": {
+    "en": {
+     "title": "AI.ROBOTECH starts: safe autonomous robotics for higher education",
+     "summary": "A new Erasmus+ partnership of seven partners from six countries will build a free university course and an online robot lab.",
+     "alt": "Map of Europe linking the seven AI.ROBOTECH partners to TU Wien",
+     "html": "<p>AI.ROBOTECH started on 1 October 2026. Over three years, seven partners from six countries will develop a free university course and an online robot lab on safe autonomous robotics. The project is co-funded by the European Union through Erasmus+ KA220-HED.</p>\n<p>The partnership is coordinated by TU Wien. Students will learn how autonomous robots navigate, perceive their surroundings and work safely and securely around people, starting in simulation.</p>\n<h2>What the project will deliver</h2>\n<ul><li>Learning modules on navigation, perception, human–robot interaction, safety and cybersecurity</li><li>Simulation scenarios for the online Robot Lab</li><li>Teaching approaches that partners can reuse in their own courses</li></ul>"
+    },
+    "de": {
+     "title": "AI.ROBOTECH startet: sichere autonome Robotik für die Hochschulbildung",
+     "summary": "Eine neue Erasmus+-Partnerschaft aus sieben Partnern in sechs Ländern entwickelt einen kostenlosen Hochschulkurs und ein Online-Robotiklabor.",
+     "alt": "Europakarte, auf der die sieben AI.ROBOTECH-Partner mit der TU Wien verbunden sind",
+     "html": "<p>AI.ROBOTECH ist am 1. Oktober 2026 gestartet. In drei Jahren entwickeln sieben Partner aus sechs Ländern einen kostenlosen Hochschulkurs und ein Online-Robotiklabor zu sicherer autonomer Robotik. Das Projekt wird von der Europäischen Union über Erasmus+ KA220-HED kofinanziert.</p>\n<p>Koordiniert wird die Partnerschaft von der TU Wien. Studierende lernen, wie autonome Roboter navigieren, ihre Umgebung wahrnehmen und sicher und geschützt in der Nähe von Menschen arbeiten – zuerst in der Simulation.</p>\n<h2>Was das Projekt liefert</h2>\n<ul><li>Lernmodule zu Navigation, Wahrnehmung, Mensch-Roboter-Interaktion, Sicherheit und Cybersicherheit</li><li>Simulationsszenarien für das Online-Robotiklabor</li><li>Lehransätze, die Partner in eigenen Kursen nutzen können</li></ul>"
+    },
+    "it": {
+     "title": "Parte AI.ROBOTECH: robotica autonoma sicura per l'istruzione superiore",
+     "summary": "Un nuovo partenariato Erasmus+ di sette partner di sei Paesi realizzerà un corso universitario gratuito e un laboratorio di robotica online.",
+     "alt": "Mappa d'Europa che collega i sette partner di AI.ROBOTECH alla TU Wien",
+     "html": "<p>AI.ROBOTECH è partito il 1° ottobre 2026. In tre anni, sette partner di sei Paesi svilupperanno un corso universitario gratuito e un laboratorio di robotica online sulla robotica autonoma sicura. Il progetto è cofinanziato dall&#39;Unione europea tramite Erasmus+ KA220-HED.</p>\n<p>Il partenariato è coordinato dalla TU Wien. Gli studenti impareranno come i robot autonomi si muovono, percepiscono l&#39;ambiente e lavorano in modo sicuro e protetto accanto alle persone, partendo dalla simulazione.</p>\n<h2>Cosa realizzerà il progetto</h2>\n<ul><li>Moduli didattici su navigazione, percezione, interazione uomo-robot, sicurezza e cybersicurezza</li><li>Scenari di simulazione per il Robot Lab online</li><li>Approcci didattici che i partner possono riutilizzare nei propri corsi</li></ul>"
+    },
+    "et": {
+     "title": "AI.ROBOTECH algab: ohutu autonoomne robootika kõrghariduses",
+     "summary": "Uus Erasmus+ partnerlus, kuhu kuulub seitse partnerit kuuest riigist, loob tasuta ülikoolikursuse ja veebipõhise robotilabori.",
+     "alt": "Euroopa kaart, millel seitse AI.ROBOTECHi partnerit on ühendatud TU Wieniga",
+     "html": "<p>AI.ROBOTECH algas 1. oktoobril 2026. Kolme aasta jooksul arendavad seitse partnerit kuuest riigist ohutu autonoomse robootika teemal tasuta ülikoolikursuse ja veebipõhise robotilabori. Projekti kaasrahastab Euroopa Liit programmi Erasmus+ KA220-HED kaudu.</p>\n<p>Partnerlust koordineerib TU Wien. Üliõpilased õpivad, kuidas autonoomsed robotid liiguvad, oma ümbrust tajuvad ning inimeste läheduses ohutult ja turvaliselt töötavad – alustades simulatsioonist.</p>\n<h2>Mida projekt loob</h2>\n<ul><li>Õppemoodulid navigatsiooni, taju, inimese ja roboti koostöö, ohutuse ja küberturbe kohta</li><li>Simulatsioonistsenaariumid veebipõhisele robotilaborile</li><li>Õpetamisviisid, mida partnerid saavad oma kursustel kasutada</li></ul>"
+    },
+    "tr": {
+     "title": "AI.ROBOTECH başladı: Yükseköğretim için güvenli otonom robotik",
+     "summary": "Altı ülkeden yedi ortağın yer aldığı yeni bir Erasmus+ ortaklığı, ücretsiz bir üniversite dersi ve çevrim içi bir robot laboratuvarı geliştirecek.",
+     "alt": "Yedi AI.ROBOTECH ortağını TU Wien'e bağlayan Avrupa haritası",
+     "html": "<p>AI.ROBOTECH 1 Ekim 2026&#39;da başladı. Altı ülkeden yedi ortak, üç yıl boyunca güvenli otonom robotik üzerine ücretsiz bir üniversite dersi ve çevrim içi bir robot laboratuvarı geliştirecek. Proje, Erasmus+ KA220-HED aracılığıyla Avrupa Birliği tarafından eş finanse ediliyor.</p>\n<p>Ortaklığın koordinatörü TU Wien. Öğrenciler otonom robotların nasıl yol bulduğunu, çevresini nasıl algıladığını ve insanların yanında nasıl güvenli çalıştığını önce simülasyonda öğrenecek.</p>\n<h2>Projenin çıktıları</h2>\n<ul><li>Navigasyon, algılama, insan–robot etkileşimi, güvenlik ve siber güvenlik üzerine öğrenme modülleri</li><li>Çevrim içi Robot Laboratuvarı için simülasyon senaryoları</li><li>Ortakların kendi derslerinde kullanabileceği öğretim yaklaşımları</li></ul>"
+    },
+    "el": {
+     "title": "Ξεκινά το AI.ROBOTECH: ασφαλής αυτόνομη ρομποτική για την ανώτατη εκπαίδευση",
+     "summary": "Μια νέα σύμπραξη Erasmus+ επτά εταίρων από έξι χώρες θα δημιουργήσει ένα δωρεάν πανεπιστημιακό μάθημα και ένα διαδικτυακό εργαστήριο ρομποτικής.",
+     "alt": "Χάρτης της Ευρώπης που συνδέει τους επτά εταίρους του AI.ROBOTECH με το TU Wien",
+     "html": "<p>Το AI.ROBOTECH ξεκίνησε την 1η Οκτωβρίου 2026. Μέσα σε τρία χρόνια, επτά εταίροι από έξι χώρες θα αναπτύξουν ένα δωρεάν πανεπιστημιακό μάθημα και ένα διαδικτυακό εργαστήριο ρομποτικής για την ασφαλή αυτόνομη ρομποτική. Το έργο συγχρηματοδοτείται από την Ευρωπαϊκή Ένωση μέσω του Erasmus+ KA220-HED.</p>\n<p>Συντονιστής της σύμπραξης είναι το TU Wien. Οι φοιτητές θα μάθουν πώς τα αυτόνομα ρομπότ κινούνται, αντιλαμβάνονται το περιβάλλον τους και λειτουργούν με ασφάλεια δίπλα στους ανθρώπους, ξεκινώντας από την προσομοίωση.</p>\n<h2>Τι θα δημιουργήσει το έργο</h2>\n<ul><li>Εκπαιδευτικές ενότητες για πλοήγηση, αντίληψη, αλληλεπίδραση ανθρώπου–ρομπότ, ασφάλεια και κυβερνοασφάλεια</li><li>Σενάρια προσομοίωσης για το διαδικτυακό Robot Lab</li><li>Διδακτικές προσεγγίσεις που οι εταίροι μπορούν να αξιοποιήσουν στα δικά τους μαθήματα</li></ul>"
     }
    }
   }
