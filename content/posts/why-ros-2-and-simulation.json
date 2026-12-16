@@ -7,38 +7,38 @@
     "category": "news",
     "author": "",
     "organisation": "AI.ROBOTECH Consortium",
-    "cover": "/content/media/robot-render.jpg",
-    "cover_alt": "White mobile robot with a robot arm",
+    "cover": "/content/media/why-ros-2-and-simulation.jpg",
+    "cover_alt": "A laptop shows a simulated robot inside a red safety zone in a virtual warehouse; the same small robot stands on the desk beside it, next to a notebook with sketched routes",
     "summary": "Simulation first, safety always: learners test how a robot behaves before anything moves in a real space.",
     "body": "Autonomous robots are tested long before they move among people. AI.ROBOTECH follows the same order in teaching: learners first build and test robot behaviour in simulation, where mistakes are safe and every situation can be repeated.\n\nThe course uses ROS 2, the open framework that many research labs and companies use to connect sensors, planning and control. Learning with the same tools makes it easier to move from the course to real projects.\n\n## Simulation first, safety always\n\nIn simulation, learners can change one thing at a time: a person stepping into a corridor, a sensor that sees less in poor light, or a safety zone that is too small. They see the effect at once and understand why safety rules exist."
   },
   "de": {
     "title": "Warum der Kurs auf ROS 2 und Simulation setzt",
-    "cover_alt": "Weißer mobiler Roboter mit Roboterarm",
+    "cover_alt": "Ein Laptop zeigt einen simulierten Roboter mit roter Schutzzone in einem virtuellen Lager; derselbe kleine Roboter steht daneben auf dem Tisch, neben einem Notizbuch mit skizzierten Routen",
     "summary": "Erst simulieren, immer sicher: Lernende testen das Verhalten eines Roboters, bevor sich im realen Raum etwas bewegt.",
     "body": "Autonome Roboter werden lange getestet, bevor sie sich zwischen Menschen bewegen. AI.ROBOTECH folgt in der Lehre derselben Reihenfolge: Lernende entwickeln und testen Roboterverhalten zuerst in der Simulation, wo Fehler gefahrlos sind und jede Situation wiederholt werden kann.\n\nDer Kurs nutzt ROS 2, das offene Framework, mit dem viele Forschungslabore und Unternehmen Sensorik, Planung und Steuerung verbinden. Wer mit denselben Werkzeugen lernt, findet leichter den Weg vom Kurs in echte Projekte.\n\n## Erst simulieren, immer sicher\n\nIn der Simulation lässt sich jeweils eine Sache ändern: eine Person, die in einen Gang tritt, ein Sensor, der bei schlechtem Licht weniger sieht, oder eine zu kleine Schutzzone. Die Wirkung ist sofort sichtbar – und damit auch, warum es Sicherheitsregeln gibt."
   },
   "it": {
     "title": "Perché il corso si basa su ROS 2 e sulla simulazione",
-    "cover_alt": "Robot mobile bianco con braccio robotico",
+    "cover_alt": "Un portatile mostra un robot simulato dentro una zona di sicurezza rossa in un magazzino virtuale; lo stesso piccolo robot è sulla scrivania accanto, vicino a un quaderno con percorsi disegnati",
     "summary": "Prima la simulazione, sempre la sicurezza: chi impara prova il comportamento del robot prima che qualcosa si muova in uno spazio reale.",
     "body": "I robot autonomi vengono testati a lungo prima di muoversi tra le persone. AI.ROBOTECH segue lo stesso ordine nella didattica: chi impara sviluppa e prova il comportamento del robot prima in simulazione, dove gli errori non sono pericolosi e ogni situazione si può ripetere.\n\nIl corso usa ROS 2, il framework aperto con cui molti laboratori di ricerca e aziende collegano sensori, pianificazione e controllo. Imparare con gli stessi strumenti rende più facile il passaggio dal corso ai progetti reali.\n\n## Prima la simulazione, sempre la sicurezza\n\nIn simulazione si può cambiare una cosa alla volta: una persona che entra in un corridoio, un sensore che vede meno con poca luce, una zona di sicurezza troppo piccola. L'effetto è subito visibile, e si capisce perché esistono le regole di sicurezza."
   },
   "et": {
     "title": "Miks kursus tugineb ROS 2-le ja simulatsioonile",
-    "cover_alt": "Valge robotkäega mobiilne robot",
+    "cover_alt": "Sülearvutis on simuleeritud robot punases ohutsoonis virtuaalses laos; sama väike robot seisab kõrval laual, märkmiku kõrval, kuhu on joonistatud teekonnad",
     "summary": "Kõigepealt simulatsioon, alati ohutus: õppijad katsetavad roboti käitumist enne, kui päris ruumis midagi liigub.",
     "body": "Autonoomseid roboteid katsetatakse kaua enne, kui need inimeste keskel liiguvad. AI.ROBOTECH järgib õpetamisel sama järjekorda: õppijad loovad ja katsetavad roboti käitumist kõigepealt simulatsioonis, kus vead on ohutud ja iga olukorda saab korrata.\n\nKursusel kasutatakse ROS 2-te – avatud raamistikku, millega paljud uurimislaborid ja ettevõtted ühendavad andurid, planeerimise ja juhtimise. Samade tööriistadega õppides on kursuselt päris projektidesse lihtsam üle minna.\n\n## Kõigepealt simulatsioon, alati ohutus\n\nSimulatsioonis saab muuta korraga üht asja: koridori astuvat inimest, hämaras halvemini nägevat andurit või liiga väikest ohutsooni. Mõju on kohe näha ja selgub, miks ohutusreeglid on olemas."
   },
   "tr": {
     "title": "Ders neden ROS 2 ve simülasyon üzerine kurulu?",
-    "cover_alt": "Robot kollu beyaz mobil robot",
+    "cover_alt": "Dizüstü bilgisayarda sanal bir depoda kırmızı güvenlik alanı içinde simüle edilmiş bir robot; aynı küçük robot yanında masada, rotaların çizildiği bir defterin yanında duruyor",
     "summary": "Önce simülasyon, her zaman güvenlik: Öğrenciler robotun davranışını, gerçek bir ortamda hiçbir şey hareket etmeden önce test eder.",
     "body": "Otonom robotlar, insanların arasında hareket etmeden çok önce test edilir. AI.ROBOTECH derslerde de aynı sırayı izler: Öğrenciler robot davranışını önce simülasyonda kurar ve dener. Burada hatalar tehlikesizdir ve her durum tekrar edilebilir.\n\nDers, birçok araştırma laboratuvarının ve şirketin sensörleri, planlamayı ve kontrolü birbirine bağlamak için kullandığı açık çerçeve ROS 2'yi kullanır. Aynı araçlarla öğrenmek, dersten gerçek projelere geçişi kolaylaştırır.\n\n## Önce simülasyon, her zaman güvenlik\n\nSimülasyonda her seferinde tek bir şey değiştirilebilir: koridora adım atan bir kişi, loş ışıkta daha az gören bir sensör ya da fazla küçük bir güvenlik bölgesi. Sonuç hemen görülür ve güvenlik kurallarının neden var olduğu anlaşılır."
   },
   "el": {
     "title": "Γιατί το μάθημα βασίζεται στο ROS 2 και στην προσομοίωση",
-    "cover_alt": "Λευκό κινητό ρομπότ με ρομποτικό βραχίονα",
+    "cover_alt": "Φορητός υπολογιστής δείχνει προσομοιωμένο ρομπότ μέσα σε κόκκινη ζώνη ασφαλείας σε εικονική αποθήκη· το ίδιο μικρό ρομπότ βρίσκεται δίπλα στο γραφείο, κοντά σε σημειωματάριο με σχεδιασμένες διαδρομές",
     "summary": "Πρώτα προσομοίωση, πάντα ασφάλεια: οι εκπαιδευόμενοι δοκιμάζουν τη συμπεριφορά του ρομπότ πριν κινηθεί οτιδήποτε σε πραγματικό χώρο.",
     "body": "Τα αυτόνομα ρομπότ δοκιμάζονται πολύ πριν κινηθούν ανάμεσα σε ανθρώπους. Το AI.ROBOTECH ακολουθεί την ίδια σειρά και στη διδασκαλία: οι εκπαιδευόμενοι αναπτύσσουν και δοκιμάζουν πρώτα τη συμπεριφορά του ρομπότ σε προσομοίωση, όπου τα λάθη δεν είναι επικίνδυνα και κάθε κατάσταση μπορεί να επαναληφθεί.\n\nΤο μάθημα χρησιμοποιεί το ROS 2, το ανοιχτό πλαίσιο με το οποίο πολλά ερευνητικά εργαστήρια και εταιρείες συνδέουν αισθητήρες, σχεδιασμό και έλεγχο. Η μάθηση με τα ίδια εργαλεία διευκολύνει τη μετάβαση από το μάθημα σε πραγματικά έργα.\n\n## Πρώτα προσομοίωση, πάντα ασφάλεια\n\nΣτην προσομοίωση μπορεί να αλλάξει ένα πράγμα κάθε φορά: ένας άνθρωπος που μπαίνει σε έναν διάδρομο, ένας αισθητήρας που βλέπει λιγότερα σε χαμηλό φωτισμό ή μια ζώνη ασφαλείας που είναι πολύ μικρή. Το αποτέλεσμα φαίνεται αμέσως και γίνεται κατανοητό γιατί υπάρχουν οι κανόνες ασφαλείας."
   }
